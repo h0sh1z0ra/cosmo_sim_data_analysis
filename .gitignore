@@ -1,0 +1,7 @@
+.venv/
+_pycache_/
+.claude/
+.environment/
+tng100-3/
+*.png
+*.pyc
